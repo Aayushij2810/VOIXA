@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+build/
+
+# Android build artifacts
+android/app/build/
+*.apk
+*.aab
